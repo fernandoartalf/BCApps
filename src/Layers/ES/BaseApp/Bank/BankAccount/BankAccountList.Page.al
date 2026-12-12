@@ -12,6 +12,7 @@ using Microsoft.Bank.Statement;
 using Microsoft.Finance.Dimension;
 using Microsoft.Finance.GeneralLedger.Reports;
 using Microsoft.Finance.ReceivablesPayables;
+using Microsoft.Foundation.Attachment;
 using Microsoft.Foundation.Comment;
 using Microsoft.Purchases.History;
 using Microsoft.Purchases.Payables;

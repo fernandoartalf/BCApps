@@ -12,6 +12,7 @@ using Microsoft.Bank.Reports;
 using Microsoft.Bank.Statement;
 using Microsoft.Finance.Dimension;
 using Microsoft.Finance.GeneralLedger.Reports;
+using Microsoft.Foundation.Attachment;
 using Microsoft.Foundation.Comment;
 using System.Diagnostics;
 using System.Email;
